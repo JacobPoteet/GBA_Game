@@ -1,7 +1,7 @@
 # GBA_Game (Chirp)
 
 Guidance for Claude Code working in this repository. Follows the workflow standard in the user
-CLAUDE.md: squash merges, `/ship` to land a PR, `/release` to cut one, bugs fixed when found.
+CLAUDE.md: squash merges, `/release` to cut a release,  bugs fixed when found.
 Deviations are listed at the end.
 
 ## What this is
